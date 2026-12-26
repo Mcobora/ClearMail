@@ -44,12 +44,29 @@ Or open `index.html` via any static file server (GitHub Pages works out of the b
 npm test
 ```
 
+## Android APK & Google Play Store
+
+ClearMail includes a zero-dependency Android wrapper (`android/`) targeting **API 35** with adaptive minimalistic launcher icons, offline ES module asset serving, file picker support for `.eml`/`.mbox`/`.json` imports, and external link handling.
+
+Build and sign the APK directly using Android SDK build-tools:
+
+```bash
+./android/build-apk.sh
+# Output: dist/ClearMail-v1.0.0.apk
+```
+
+For Google Play Store submission assets (`playstore-icon-512.png`, `feature-graphic-1024x500.png`, privacy policy draft, store copy, and `.aab` upload steps), see [`store-listing/PLAY_STORE_GUIDE.md`](store-listing/PLAY_STORE_GUIDE.md).
+
 ## Project Structure
 
 ```text
 clearmail/
 ├── index.html                  # Semantic HTML shell
+├── manifest.json               # PWA web manifest
 ├── server.mjs                  # Zero-dependency Node server + safe RFC 8058 proxy
+├── assets/                     # Web / PWA icons (180, 192, 512 PNG)
+├── android/                    # Zero-dependency Android app + build-apk.sh + Gradle files
+├── store-listing/              # Play Store 512px icon, feature graphic, privacy policy & guide
 ├── styles/
 │   ├── tokens.css              # Light & dark design tokens
 │   ├── main.css                # Layout shell & shared UI components

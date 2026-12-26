@@ -7,3 +7,14 @@ node_modules/
 dist/
 coverage/
 *.local
+
+# Android build artifacts & private signing keys
+android/build/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/app/src/main/assets/www/
+android/*.keystore
+android/*.jks
+*.keystore
+*.jks
