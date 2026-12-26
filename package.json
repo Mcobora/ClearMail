@@ -1,0 +1,25 @@
+{
+  "name": "clearmail",
+  "version": "1.0.0",
+  "description": "Email management app for discovering subscriptions, one-click unsubscribing, auto-categorizing, and summarizing emails.",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "email",
+    "unsubscribe",
+    "newsletter",
+    "categorization",
+    "summarization",
+    "rfc8058",
+    "inbox-zero"
+  ],
+  "license": "MIT"
+}

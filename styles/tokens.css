@@ -1,0 +1,146 @@
+/* ClearMail Design System Tokens — Calm Paper & Ink Editorial Palette */
+
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Light Theme Surfaces */
+  --bg-canvas: hsl(40, 20%, 96.5%);
+  --bg-surface: hsl(0, 0%, 100%);
+  --bg-surface-muted: hsl(40, 16%, 94%);
+  --bg-surface-hover: hsl(40, 18%, 92%);
+  --bg-sidebar: hsl(38, 18%, 95%);
+  --bg-reading: hsl(0, 0%, 100%);
+  --bg-summary: hsl(165, 24%, 96.5%);
+  --bg-sub-bar: hsl(36, 36%, 95.5%);
+
+  /* Borders */
+  --border-subtle: hsl(36, 12%, 88%);
+  --border-strong: hsl(36, 10%, 79%);
+  --border-focus: hsl(168, 44%, 30%);
+
+  /* Text */
+  --text-primary: hsl(220, 18%, 14%);
+  --text-secondary: hsl(220, 10%, 38%);
+  --text-muted: hsl(220, 8%, 53%);
+  --text-inverse: hsl(0, 0%, 100%);
+
+  /* Accent — Disciplined Forest Teal */
+  --accent: hsl(168, 44%, 27%);
+  --accent-hover: hsl(168, 48%, 21%);
+  --accent-soft: hsl(168, 30%, 92%);
+  --accent-text: hsl(168, 48%, 22%);
+
+  /* Semantic Status */
+  --danger: hsl(6, 62%, 44%);
+  --danger-hover: hsl(6, 65%, 36%);
+  --danger-soft: hsl(6, 55%, 94%);
+  --warning: hsl(32, 72%, 38%);
+  --warning-soft: hsl(36, 68%, 93%);
+  --success: hsl(156, 48%, 30%);
+  --success-soft: hsl(156, 38%, 92%);
+
+  /* Shadows — Subtle depth on paper */
+  --shadow-xs: 0 1px 2px hsla(220, 20%, 10%, 0.04);
+  --shadow-sm: 0 2px 6px hsla(220, 20%, 10%, 0.05), 0 1px 2px hsla(220, 20%, 10%, 0.03);
+  --shadow-md: 0 8px 24px hsla(220, 20%, 10%, 0.08), 0 2px 6px hsla(220, 20%, 10%, 0.04);
+  --shadow-lg: 0 18px 48px hsla(220, 20%, 10%, 0.14), 0 4px 12px hsla(220, 20%, 10%, 0.06);
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Radii */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 9px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --sidebar-width: 248px;
+  --topbar-height: 60px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t-fast: 140ms var(--ease);
+  --t-base: 220ms var(--ease);
+
+  /* Curated Category Swatches */
+  --cat-newsletters: hsl(208, 42%, 38%);
+  --cat-newsletters-bg: hsl(208, 42%, 93%);
+  --cat-receipts: hsl(32, 58%, 36%);
+  --cat-receipts-bg: hsl(36, 58%, 92%);
+  --cat-promotions: hsl(12, 52%, 44%);
+  --cat-promotions-bg: hsl(14, 52%, 93%);
+  --cat-work: hsl(168, 44%, 27%);
+  --cat-work-bg: hsl(168, 32%, 92%);
+  --cat-social: hsl(338, 36%, 40%);
+  --cat-social-bg: hsl(338, 36%, 93%);
+  --cat-notifications: hsl(220, 12%, 42%);
+  --cat-notifications-bg: hsl(220, 12%, 92%);
+  --cat-personal: hsl(96, 28%, 33%);
+  --cat-personal-bg: hsl(96, 28%, 92%);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: hsl(220, 14%, 10%);
+  --bg-surface: hsl(220, 13%, 13.5%);
+  --bg-surface-muted: hsl(220, 12%, 17%);
+  --bg-surface-hover: hsl(220, 12%, 20%);
+  --bg-sidebar: hsl(220, 14%, 11.5%);
+  --bg-reading: hsl(220, 13%, 13%);
+  --bg-summary: hsl(168, 18%, 16%);
+  --bg-sub-bar: hsl(32, 18%, 17%);
+
+  --border-subtle: hsl(220, 11%, 22%);
+  --border-strong: hsl(220, 10%, 31%);
+  --border-focus: hsl(168, 42%, 48%);
+
+  --text-primary: hsl(40, 14%, 92%);
+  --text-secondary: hsl(220, 10%, 72%);
+  --text-muted: hsl(220, 8%, 54%);
+  --text-inverse: hsl(220, 18%, 10%);
+
+  --accent: hsl(168, 40%, 46%);
+  --accent-hover: hsl(168, 42%, 54%);
+  --accent-soft: hsl(168, 26%, 20%);
+  --accent-text: hsl(168, 44%, 68%);
+
+  --danger: hsl(6, 62%, 60%);
+  --danger-hover: hsl(6, 66%, 68%);
+  --danger-soft: hsl(6, 36%, 20%);
+  --warning: hsl(36, 72%, 58%);
+  --warning-soft: hsl(34, 34%, 19%);
+  --success: hsl(156, 44%, 52%);
+  --success-soft: hsl(156, 26%, 19%);
+
+  --shadow-xs: 0 1px 2px hsla(0, 0%, 0%, 0.25);
+  --shadow-sm: 0 2px 6px hsla(0, 0%, 0%, 0.3);
+  --shadow-md: 0 10px 28px hsla(0, 0%, 0%, 0.4);
+  --shadow-lg: 0 20px 56px hsla(0, 0%, 0%, 0.55);
+
+  --cat-newsletters: hsl(208, 56%, 68%);
+  --cat-newsletters-bg: hsl(208, 30%, 20%);
+  --cat-receipts: hsl(34, 64%, 66%);
+  --cat-receipts-bg: hsl(32, 30%, 20%);
+  --cat-promotions: hsl(12, 62%, 68%);
+  --cat-promotions-bg: hsl(12, 30%, 21%);
+  --cat-work: hsl(168, 44%, 64%);
+  --cat-work-bg: hsl(168, 26%, 19%);
+  --cat-social: hsl(338, 44%, 70%);
+  --cat-social-bg: hsl(338, 24%, 21%);
+  --cat-notifications: hsl(220, 14%, 70%);
+  --cat-notifications-bg: hsl(220, 14%, 21%);
+  --cat-personal: hsl(96, 36%, 64%);
+  --cat-personal-bg: hsl(96, 22%, 19%);
+}
